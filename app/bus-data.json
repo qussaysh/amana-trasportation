@@ -1,0 +1,65 @@
+{
+"company_info": {
+"name": "Amana Transportation",
+"description": "Modern public bus service connecting key areas in Kuala Lumpur and surrounding regions, focused on reliability and passenger comfort."
+},
+"bus_lines": [
+{
+"id": 1,
+"name": "KLCC - Petaling Jaya Express",
+"current_location": { "latitude": 3.158, "longitude": 101.711 },
+"status": "Active",
+"passengers": { "current": 32, "capacity": 45 },
+"bus_stops": [
+{ "id": 1, "name": "KLCC Station", "estimated_arrival": "14:20", "is_next_stop": true },
+{ "id": 2, "name": "Pavilion KL", "estimated_arrival": "14:28", "is_next_stop": false },
+{ "id": 3, "name": "Mid Valley Megamall", "estimated_arrival": "14:42", "is_next_stop": false }
+]
+},
+{
+"id": 2,
+"name": "Old Town - Mont Kiara Connector",
+"current_location": { "latitude": 3.139, "longitude": 101.6869 },
+"status": "Active",
+"passengers": { "current": 28, "capacity": 40 },
+"bus_stops": [
+{ "id": 1, "name": "KL Sentral", "estimated_arrival": "14:15", "is_next_stop": false },
+{ "id": 2, "name": "Central Market", "estimated_arrival": "14:25", "is_next_stop": true },
+{ "id": 3, "name": "Chinatown", "estimated_arrival": "14:30", "is_next_stop": false }
+]
+},
+{
+"id": 3,
+"name": "Airport - City Circle",
+"current_location": { "latitude": 2.7456, "longitude": 101.7072 },
+"status": "Active",
+"passengers": { "current": 15, "capacity": 50 },
+"bus_stops": [
+{ "id": 1, "name": "KLIA Terminal 1", "estimated_arrival": "14:30", "is_next_stop": false },
+{ "id": 2, "name": "KLIA Terminal 2", "estimated_arrival": "14:40", "is_next_stop": false },
+{ "id": 3, "name": "Putrajaya Central", "estimated_arrival": "15:10", "is_next_stop": true }
+]
+},
+{
+"id": 4,
+"name": "University Express",
+"current_location": { "latitude": 3.1204, "longitude": 101.6535 },
+"status": "Maintenance",
+"passengers": { "current": 0, "capacity": 35 },
+"bus_stops": [
+{ "id": 1, "name": "Universiti Malaya", "estimated_arrival": "N/A", "is_next_stop": false }
+]
+},
+{
+"id": 5,
+"name": "Shopping District Shuttle",
+"current_location": { "latitude": 3.149, "longitude": 101.7101 },
+"status": "Active",
+"passengers": { "current": 42, "capacity": 45 },
+"bus_stops": [
+{ "id": 1, "name": "Pavilion KL", "estimated_arrival": "14:22", "is_next_stop": false },
+{ "id": 2, "name": "Lot 10 Shopping Centre", "estimated_arrival": "14:25", "is_next_stop": true }
+]
+}
+]
+}
